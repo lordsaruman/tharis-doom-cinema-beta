@@ -20,8 +20,10 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: lordsaruman/tharis-doom-investor-experience
-          ref: 1924210f8d627c67d2a867b05761fdb8668bda50
+          ref: 44f727b95798ec7a87e9c10bf5a4eab4ef1d3012
           persist-credentials: false
+      - run: pip install opencv-python-headless numpy
+      - run: python docs/home-cinema/recut-original.py
       - run: |
           mkdir -p site
           cp index.html site/
