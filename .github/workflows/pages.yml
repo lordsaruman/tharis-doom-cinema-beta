@@ -20,7 +20,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: lordsaruman/tharis-doom-investor-experience
-          ref: aaf5614b64262436db54de215f731c0e2c48c351
+          ref: dd78f718c8824c739b69a20d384c419d9bf626a6
           persist-credentials: false
       - run: |
           mkdir -p site
