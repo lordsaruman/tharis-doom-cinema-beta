@@ -1,1 +1,0 @@
-# tharis-doom-cinema-beta
